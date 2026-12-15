@@ -1,19 +1,18 @@
 class Fullthrottle < Formula
-  desc "Get full capacity from small local LLMs: doctor, smart-thinking proxy, MCP server"
+  desc "Get full capacity from small local LLMs: doctor, thinking proxy, MCP server"
   homepage "https://github.com/Suriyakumarvijayanayagam/Fullthrottle"
-  version "0.8.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.3/fullthrottle-v0.8.3-aarch64-apple-darwin.tar.gz"
-      sha256 "c66dfc0932764b8a903fca073d10c79220f043202ea3fd4e80d3a9f8dbe3eea5"
+      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.4/fullthrottle-v0.8.4-aarch64-apple-darwin.tar.gz"
+      sha256 "dab8505ede5ec4b6d2f6a54d5a004baa51315387cb107d46acb383b7d248df70"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.3/fullthrottle-v0.8.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "61e28c8db870e8bc613b8acf2c20b071d40b4d7a0ba0b9f55b07a45ec6215df1"
+      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.4/fullthrottle-v0.8.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "233eba4e236000a9d9c551fd97e3e206bb9ff8b62b81863ed78440db4def967a"
     end
   end
 
