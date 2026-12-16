@@ -5,14 +5,14 @@ class Fullthrottle < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.4/fullthrottle-v0.8.4-aarch64-apple-darwin.tar.gz"
-      sha256 "dab8505ede5ec4b6d2f6a54d5a004baa51315387cb107d46acb383b7d248df70"
+      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.5/fullthrottle-v0.8.5-aarch64-apple-darwin.tar.gz"
+      sha256 "ad6ef623384b1b613280a064b593d3acb1e3ba469d5e015d86c7184d0ce9646e"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.4/fullthrottle-v0.8.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "233eba4e236000a9d9c551fd97e3e206bb9ff8b62b81863ed78440db4def967a"
+      url "https://github.com/Suriyakumarvijayanayagam/Fullthrottle/releases/download/v0.8.5/fullthrottle-v0.8.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9428ee9a6f39c064fa5bb7e9d5086ef3de3bba860b0d832c2bf649613ebc7345"
     end
   end
 
